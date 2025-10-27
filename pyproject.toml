@@ -1,0 +1,19 @@
+[project]
+name = "wapp-cv-mgmt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.120.0",
+    "google-api-python-client>=2.185.0",
+    "google-auth>=2.41.1",
+    "google-auth-httplib2>=0.2.0",
+    "google-auth-oauthlib>=1.2.2",
+    "gspread>=6.2.1",
+    "pypdf2>=3.0.1",
+    "python-multipart>=0.0.20",
+    "twilio>=9.8.4",
+    "uvicorn>=0.38.0",
+]
